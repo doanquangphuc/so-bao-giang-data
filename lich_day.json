@@ -1870,7 +1870,7 @@
     "tbdh": ""
   },
   {
-    "ngay": "25/11/2026",
+    "ngay": "26/11/2026",
     "thu": "Thứ 4",
     "tiet": "1",
     "lop": "12/4",
@@ -1880,7 +1880,7 @@
     "tbdh": "TB chứng minh ĐL Charles"
   },
   {
-    "ngay": "25/11/2026",
+    "ngay": "26/11/2026",
     "thu": "Thứ 4",
     "tiet": "2",
     "lop": "12/8",
@@ -1890,7 +1890,7 @@
     "tbdh": ""
   },
   {
-    "ngay": "25/11/2026",
+    "ngay": "26/11/2026",
     "thu": "Thứ 4",
     "tiet": "3",
     "lop": "12/7",
@@ -1900,7 +1900,7 @@
     "tbdh": ""
   },
   {
-    "ngay": "25/11/2026",
+    "ngay": "26/11/2026",
     "thu": "Thứ 4",
     "tiet": "5",
     "lop": "12/7",
@@ -1910,7 +1910,7 @@
     "tbdh": "TB chứng minh ĐL Charles"
   },
   {
-    "ngay": "26/11/2026",
+    "ngay": "27/11/2026",
     "thu": "Thứ 5",
     "tiet": "1",
     "lop": "12/4",
@@ -1920,7 +1920,7 @@
     "tbdh": ""
   },
   {
-    "ngay": "26/11/2026",
+    "ngay": "27/11/2026",
     "thu": "Thứ 5",
     "tiet": "3",
     "lop": "12/7",
@@ -1930,7 +1930,7 @@
     "tbdh": ""
   },
   {
-    "ngay": "26/11/2026",
+    "ngay": "27/11/2026",
     "thu": "Thứ 5",
     "tiet": "4",
     "lop": "12/12",
@@ -1940,7 +1940,7 @@
     "tbdh": ""
   },
   {
-    "ngay": "26/11/2026",
+    "ngay": "27/11/2026",
     "thu": "Thứ 5",
     "tiet": "5",
     "lop": "11/8",
@@ -1950,7 +1950,7 @@
     "tbdh": ""
   },
   {
-    "ngay": "27/11/2026",
+    "ngay": "28/11/2026",
     "thu": "Thứ 6",
     "tiet": "3",
     "lop": "12/7",
@@ -1960,7 +1960,7 @@
     "tbdh": ""
   },
   {
-    "ngay": "27/11/2026",
+    "ngay": "28/11/2026",
     "thu": "Thứ 6",
     "tiet": "4",
     "lop": "12/8",
@@ -1970,7 +1970,7 @@
     "tbdh": ""
   },
   {
-    "ngay": "27/11/2026",
+    "ngay": "28/11/2026",
     "thu": "Thứ 6",
     "tiet": "5",
     "lop": "12/12",
@@ -1980,7 +1980,7 @@
     "tbdh": ""
   },
   {
-    "ngay": "28/11/2026",
+    "ngay": "29/11/2026",
     "thu": "Thứ 7",
     "tiet": "1",
     "lop": "12/4",
@@ -1990,13 +1990,183 @@
     "tbdh": ""
   },
   {
-    "ngay": "28/11/2026",
+    "ngay": "29/11/2026",
     "thu": "Thứ 7",
     "tiet": "2",
     "lop": "12/12",
     "mon": "HĐTN 12",
     "ppct": "36",
     "bai": "Kiểm tra giữa kì 1",
+    "tbdh": ""
+  },
+  {
+    "ngay": "01/12/2026",
+    "thu": "Thứ 3",
+    "tiet": "1",
+    "lop": "11/8",
+    "mon": "CNCN 11",
+    "ppct": "24",
+    "bai": "Bài 10. Dự án: Chế tạo sản phẩm bằng phương pháp gia công cắt gọt (t3)",
+    "tbdh": ""
+  },
+  {
+    "ngay": "01/12/2026",
+    "thu": "Thứ 3",
+    "tiet": "2",
+    "lop": "12/4",
+    "mon": "VẬT LÍ 12",
+    "ppct": "24",
+    "bai": "Bài 11. Phương trình trạng thái của khí lí tưởng (1)",
+    "tbdh": ""
+  },
+  {
+    "ngay": "01/12/2026",
+    "thu": "Thứ 3",
+    "tiet": "3",
+    "lop": "12/7",
+    "mon": "VẬT LÍ 12",
+    "ppct": "24",
+    "bai": "Bài 11. Phương trình trạng thái của khí lí tưởng (1)",
+    "tbdh": ""
+  },
+  {
+    "ngay": "01/12/2026",
+    "thu": "Thứ 3",
+    "tiet": "5",
+    "lop": "12/7",
+    "mon": "VẬT LÍ 12",
+    "ppct": "25",
+    "bai": "Bài 11. Phương trình trạng thái của khí lí tưởng (2)",
+    "tbdh": ""
+  },
+  {
+    "ngay": "02/12/2026",
+    "thu": "Thứ 4",
+    "tiet": "1",
+    "lop": "12/4",
+    "mon": "VẬT LÍ 12",
+    "ppct": "25",
+    "bai": "Bài 11. Phương trình trạng thái của khí lí tưởng (2)",
+    "tbdh": ""
+  },
+  {
+    "ngay": "02/12/2026",
+    "thu": "Thứ 4",
+    "tiet": "2",
+    "lop": "12/8",
+    "mon": "CNCN 12",
+    "ppct": "25",
+    "bai": "Bài 10: Thiết kế và lắp đặt mạch điện điều khiển trong gia đình (t3)",
+    "tbdh": ""
+  },
+  {
+    "ngay": "02/12/2026",
+    "thu": "Thứ 4",
+    "tiet": "3",
+    "lop": "12/7",
+    "mon": "HĐTN 12",
+    "ppct": "37",
+    "bai": "CĐ4 Trách nhiệm với gia đình (t1)",
+    "tbdh": ""
+  },
+  {
+    "ngay": "02/12/2026",
+    "thu": "Thứ 4",
+    "tiet": "5",
+    "lop": "12/7",
+    "mon": "VẬT LÍ 12",
+    "ppct": "12CD",
+    "bai": "CĐ1-B4. Chỉnh lưu dòng điện xoay chiều (4)",
+    "tbdh": "Hộp mạch chỉnh lưu"
+  },
+  {
+    "ngay": "03/12/2026",
+    "thu": "Thứ 5",
+    "tiet": "1",
+    "lop": "12/4",
+    "mon": "CNCN 12",
+    "ppct": "25",
+    "bai": "Bài 10: Thiết kế và lắp đặt mạch điện điều khiển trong gia đình (t3)",
+    "tbdh": ""
+  },
+  {
+    "ngay": "03/12/2026",
+    "thu": "Thứ 5",
+    "tiet": "3",
+    "lop": "12/7",
+    "mon": "HĐTN 12",
+    "ppct": "38",
+    "bai": "CĐ4 Trách nhiệm với gia đình (t2)",
+    "tbdh": ""
+  },
+  {
+    "ngay": "03/12/2026",
+    "thu": "Thứ 5",
+    "tiet": "4",
+    "lop": "12/12",
+    "mon": "HĐTN 12",
+    "ppct": "37",
+    "bai": "CĐ4 Trách nhiệm với gia đình (t1)",
+    "tbdh": ""
+  },
+  {
+    "ngay": "03/12/2026",
+    "thu": "Thứ 5",
+    "tiet": "5",
+    "lop": "11/8",
+    "mon": "CNCN 11",
+    "ppct": "25",
+    "bai": "Tổng kết Chương 3",
+    "tbdh": ""
+  },
+  {
+    "ngay": "04/12/2026",
+    "thu": "Thứ 6",
+    "tiet": "3",
+    "lop": "12/7",
+    "mon": "HĐTN 12",
+    "ppct": "39",
+    "bai": "CĐ4 Trách nhiệm với gia đình (t3)",
+    "tbdh": ""
+  },
+  {
+    "ngay": "04/12/2026",
+    "thu": "Thứ 6",
+    "tiet": "4",
+    "lop": "12/8",
+    "mon": "CNCN 12",
+    "ppct": "26",
+    "bai": "Bài 10: Thiết kế và lắp đặt mạch điện điều khiển trong gia đình (t4)",
+    "tbdh": ""
+  },
+  {
+    "ngay": "04/12/2026",
+    "thu": "Thứ 6",
+    "tiet": "5",
+    "lop": "12/12",
+    "mon": "HĐTN 12",
+    "ppct": "38",
+    "bai": "CĐ4 Trách nhiệm với gia đình (t2)",
+    "tbdh": ""
+  },
+  {
+    "ngay": "05/12/2026",
+    "thu": "Thứ 7",
+    "tiet": "1",
+    "lop": "12/4",
+    "mon": "CNCN 12",
+    "ppct": "26",
+    "bai": "Bài 10: Thiết kế và lắp đặt mạch điện điều khiển trong gia đình (t4)",
+    "tbdh": ""
+  },
+  {
+    "ngay": "05/12/2026",
+    "thu": "Thứ 7",
+    "tiet": "2",
+    "lop": "12/12",
+    "mon": "HĐTN 12",
+    "ppct": "39",
+    "bai": "CĐ4 Trách nhiệm với gia đình (t3)",
     "tbdh": ""
   }
 ]
