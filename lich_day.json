@@ -2170,7 +2170,7 @@
     "tbdh": ""
   },
   {
-    "ngay": "08/12/2026",
+    "ngay": "10/12/2026",
     "thu": "Thứ 3",
     "tiet": "1",
     "lop": "12/8",
@@ -2180,7 +2180,7 @@
     "tbdh": ""
   },
   {
-    "ngay": "08/12/2026",
+    "ngay": "10/12/2026",
     "thu": "Thứ 3",
     "tiet": "2",
     "lop": "12/4",
@@ -2190,7 +2190,7 @@
     "tbdh": ""
   },
   {
-    "ngay": "08/12/2026",
+    "ngay": "10/12/2026",
     "thu": "Thứ 3",
     "tiet": "3",
     "lop": "12/7",
@@ -2200,7 +2200,7 @@
     "tbdh": ""
   },
   {
-    "ngay": "08/12/2026",
+    "ngay": "10/12/2026",
     "thu": "Thứ 3",
     "tiet": "5",
     "lop": "11/8",
@@ -2210,7 +2210,7 @@
     "tbdh": ""
   },
   {
-    "ngay": "09/12/2026",
+    "ngay": "11/12/2026",
     "thu": "Thứ 4",
     "tiet": "1",
     "lop": "12/4",
@@ -2220,7 +2220,7 @@
     "tbdh": ""
   },
   {
-    "ngay": "09/12/2026",
+    "ngay": "11/12/2026",
     "thu": "Thứ 4",
     "tiet": "3",
     "lop": "12/7",
@@ -2230,7 +2230,7 @@
     "tbdh": ""
   },
   {
-    "ngay": "09/12/2026",
+    "ngay": "11/12/2026",
     "thu": "Thứ 4",
     "tiet": "4",
     "lop": "12/7",
@@ -2240,7 +2240,7 @@
     "tbdh": ""
   },
   {
-    "ngay": "09/12/2026",
+    "ngay": "11/12/2026",
     "thu": "Thứ 4",
     "tiet": "5",
     "lop": "12/7",
@@ -2250,7 +2250,7 @@
     "tbdh": ""
   },
   {
-    "ngay": "10/12/2026",
+    "ngay": "12/12/2026",
     "thu": "Thứ 5",
     "tiet": "3",
     "lop": "12/7",
@@ -2260,7 +2260,7 @@
     "tbdh": ""
   },
   {
-    "ngay": "10/12/2026",
+    "ngay": "12/12/2026",
     "thu": "Thứ 5",
     "tiet": "4",
     "lop": "12/12",
@@ -2270,7 +2270,7 @@
     "tbdh": ""
   },
   {
-    "ngay": "10/12/2026",
+    "ngay": "12/12/2026",
     "thu": "Thứ 5",
     "tiet": "5",
     "lop": "11/8",
@@ -2280,7 +2280,7 @@
     "tbdh": ""
   },
   {
-    "ngay": "11/12/2026",
+    "ngay": "13/12/2026",
     "thu": "Thứ 6",
     "tiet": "1",
     "lop": "12/4",
@@ -2290,7 +2290,7 @@
     "tbdh": ""
   },
   {
-    "ngay": "11/12/2026",
+    "ngay": "13/12/2026",
     "thu": "Thứ 6",
     "tiet": "2",
     "lop": "12/12",
@@ -2300,7 +2300,7 @@
     "tbdh": ""
   },
   {
-    "ngay": "11/12/2026",
+    "ngay": "13/12/2026",
     "thu": "Thứ 6",
     "tiet": "3",
     "lop": "12/7",
@@ -2310,7 +2310,7 @@
     "tbdh": ""
   },
   {
-    "ngay": "11/12/2026",
+    "ngay": "13/12/2026",
     "thu": "Thứ 6",
     "tiet": "4",
     "lop": "12/8",
@@ -2320,7 +2320,7 @@
     "tbdh": "Găng tay cách điện, kềm cách điện, bút thử điện"
   },
   {
-    "ngay": "12/12/2026",
+    "ngay": "14/12/2026",
     "thu": "Thứ 7",
     "tiet": "1",
     "lop": "12/4",
@@ -2330,13 +2330,183 @@
     "tbdh": "Găng tay cách điện, kềm cách điện, bút thử điện"
   },
   {
-    "ngay": "12/12/2026",
+    "ngay": "14/12/2026",
     "thu": "Thứ 7",
     "tiet": "2",
     "lop": "12/12",
     "mon": "HĐTN 12",
     "ppct": "42",
     "bai": "CĐ4 Trách nhiệm với gia đình (t6)",
+    "tbdh": ""
+  },
+  {
+    "ngay": "15/12/2026",
+    "thu": "Thứ 3",
+    "tiet": "1",
+    "lop": "12/8",
+    "mon": "CNCN 12",
+    "ppct": "29",
+    "bai": "Bài 12: Tiết kiệm điện năng (t1)",
+    "tbdh": ""
+  },
+  {
+    "ngay": "15/12/2026",
+    "thu": "Thứ 3",
+    "tiet": "2",
+    "lop": "12/4",
+    "mon": "VẬT LÍ 12",
+    "ppct": "28",
+    "bai": "Bài 13. Bài tập về khí lí tưởng (1)",
+    "tbdh": ""
+  },
+  {
+    "ngay": "15/12/2026",
+    "thu": "Thứ 3",
+    "tiet": "3",
+    "lop": "12/7",
+    "mon": "VẬT LÍ 12",
+    "ppct": "28",
+    "bai": "Bài 13. Bài tập về khí lí tưởng (1)",
+    "tbdh": ""
+  },
+  {
+    "ngay": "15/12/2026",
+    "thu": "Thứ 3",
+    "tiet": "5",
+    "lop": "11/8",
+    "mon": "CNCN 11",
+    "ppct": "28",
+    "bai": "Bài 12. Dây truyền sản xuất tự động với sự tham gia của robot (t1)",
+    "tbdh": ""
+  },
+  {
+    "ngay": "16/12/2026",
+    "thu": "Thứ 4",
+    "tiet": "1",
+    "lop": "12/4",
+    "mon": "VẬT LÍ 12",
+    "ppct": "29",
+    "bai": "Bài 13. Bài tập về khí lí tưởng (2)",
+    "tbdh": ""
+  },
+  {
+    "ngay": "16/12/2026",
+    "thu": "Thứ 4",
+    "tiet": "3",
+    "lop": "12/7",
+    "mon": "HĐTN 12",
+    "ppct": "43",
+    "bai": "CĐ4 Trách nhiệm với gia đình (t7)",
+    "tbdh": ""
+  },
+  {
+    "ngay": "16/12/2026",
+    "thu": "Thứ 4",
+    "tiet": "4",
+    "lop": "12/7",
+    "mon": "VẬT LÍ 12",
+    "ppct": "29",
+    "bai": "Bài 13. Bài tập về khí lí tưởng (2)",
+    "tbdh": ""
+  },
+  {
+    "ngay": "16/12/2026",
+    "thu": "Thứ 4",
+    "tiet": "5",
+    "lop": "12/7",
+    "mon": "VẬT LÍ 12",
+    "ppct": "14CD",
+    "bai": "CĐ2-B5. Tia X (2)",
+    "tbdh": ""
+  },
+  {
+    "ngay": "17/12/2026",
+    "thu": "Thứ 5",
+    "tiet": "3",
+    "lop": "12/7",
+    "mon": "HĐTN 12",
+    "ppct": "44",
+    "bai": "CĐ4 Trách nhiệm với gia đình (t8)",
+    "tbdh": ""
+  },
+  {
+    "ngay": "17/12/2026",
+    "thu": "Thứ 5",
+    "tiet": "4",
+    "lop": "12/12",
+    "mon": "HĐTN 12",
+    "ppct": "43",
+    "bai": "CĐ4 Trách nhiệm với gia đình (t7)",
+    "tbdh": ""
+  },
+  {
+    "ngay": "17/12/2026",
+    "thu": "Thứ 5",
+    "tiet": "5",
+    "lop": "11/8",
+    "mon": "CNCN 11",
+    "ppct": "29",
+    "bai": "Bài 12. Dây truyền sản xuất tự động với sự tham gia của robot (t2)",
+    "tbdh": ""
+  },
+  {
+    "ngay": "18/12/2026",
+    "thu": "Thứ 6",
+    "tiet": "1",
+    "lop": "12/4",
+    "mon": "CNCN 12",
+    "ppct": "29",
+    "bai": "Bài 12: Tiết kiệm điện năng (t1)",
+    "tbdh": ""
+  },
+  {
+    "ngay": "18/12/2026",
+    "thu": "Thứ 6",
+    "tiet": "2",
+    "lop": "12/12",
+    "mon": "HĐTN 12",
+    "ppct": "44",
+    "bai": "CĐ4 Trách nhiệm với gia đình (t8)",
+    "tbdh": ""
+  },
+  {
+    "ngay": "18/12/2026",
+    "thu": "Thứ 6",
+    "tiet": "3",
+    "lop": "12/7",
+    "mon": "HĐTN 12",
+    "ppct": "45",
+    "bai": "CĐ4 Trách nhiệm với gia đình (t9)",
+    "tbdh": ""
+  },
+  {
+    "ngay": "18/12/2026",
+    "thu": "Thứ 6",
+    "tiet": "4",
+    "lop": "12/8",
+    "mon": "CNCN 12",
+    "ppct": "30",
+    "bai": "Bài 12: Tiết kiệm điện năng (t2)",
+    "tbdh": ""
+  },
+  {
+    "ngay": "19/12/2026",
+    "thu": "Thứ 7",
+    "tiet": "1",
+    "lop": "12/4",
+    "mon": "CNCN 12",
+    "ppct": "30",
+    "bai": "Bài 12: Tiết kiệm điện năng (t2)",
+    "tbdh": ""
+  },
+  {
+    "ngay": "19/12/2026",
+    "thu": "Thứ 7",
+    "tiet": "2",
+    "lop": "12/12",
+    "mon": "HĐTN 12",
+    "ppct": "45",
+    "bai": "CĐ4 Trách nhiệm với gia đình (t9)",
     "tbdh": ""
   }
 ]
